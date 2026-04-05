@@ -1,0 +1,31 @@
+# PropIntel — Python Dependencies
+# Python 3.11+ required
+# Install: pip install -r requirements.txt
+
+# ── Core data ─────────────────────────────────────────────────────
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+
+# ── Machine learning ──────────────────────────────────────────────
+scikit-learn>=1.3
+
+# ── Database ──────────────────────────────────────────────────────
+sqlalchemy>=2.0
+
+# ── Dashboard & visualisation ─────────────────────────────────────
+plotly>=5.18
+dash>=2.14
+dash-bootstrap-components>=1.5
+
+# ── HTTP / APIs ───────────────────────────────────────────────────
+requests>=2.31
+
+# ── Reporting ─────────────────────────────────────────────────────
+openpyxl>=3.1          # Excel export
+
+# ── Optional: PostgreSQL support ──────────────────────────────────
+# psycopg2-binary>=2.9
+
+# ── Optional: Elasticsearch support ──────────────────────────────
+# elasticsearch>=8.0
